@@ -1,0 +1,20 @@
+{
+  "name": "agentverse-native",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native wrappers for Agentverse — Pixel Office: Capacitor (Android/iOS) + Electron (Windows/Mac). Later step — see README-BANGLA.txt.",
+  "main": "electron-main.js",
+  "scripts": {
+    "electron": "electron .",
+    "cap:sync": "npx cap sync",
+    "cap:android": "npx cap open android",
+    "cap:ios": "npx cap open ios"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/ios": "^6.0.0",
+    "electron": "^33.0.0"
+  }
+}
