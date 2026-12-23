@@ -1,0 +1,52 @@
+{
+  "name": "agentverse",
+  "version": "1.0.0",
+  "description": "Agentverse — Pixel Office: a virtual AI office to use multiple AI agents together. Moho's software project.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node build.js",
+    "electron": "electron .",
+    "dist:win": "electron-builder --win nsis --publish never",
+    "dist:mac": "electron-builder --mac dmg --publish never"
+  },
+  "keywords": [
+    "ai-agents",
+    "pixel-office",
+    "agentverse",
+    "pwa",
+    "multi-agent"
+  ],
+  "author": "Muid Hossain Asif (Moho)",
+  "license": "MIT",
+  "main": "electron/main.js",
+  "build": {
+    "appId": "com.moho.agentverse",
+    "productName": "Agentverse",
+    "files": [
+      "src/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist-electron"
+    },
+    "win": {
+      "target": "nsis",
+      "artifactName": "Agentverse-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.productivity",
+      "artifactName": "Agentverse-mac.${ext}"
+    },
+    "dmg": {
+      "title": "Agentverse"
+    }
+  }
+}
