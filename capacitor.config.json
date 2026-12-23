@@ -1,0 +1,14 @@
+{
+  "appId": "com.moho.agentverse",
+  "appName": "Agentverse",
+  "webDir": "src",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
